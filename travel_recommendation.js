@@ -137,6 +137,16 @@ searchButton.addEventListener("click", async () => {
         matchedResults = data.temples;
     }
 
+    else if (
+        searchValue === "country" ||
+        searchValue === "countries"
+    ) {
+        matchedResults = [
+            ...data.countries[0].cities,
+            ...data.countries[1].cities
+        ];
+    }
+
     else {
 
     data.countries.forEach((country) => {
